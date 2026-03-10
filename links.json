@@ -1,0 +1,53 @@
+{
+    
+    "produtos": {
+        "Equipamento pra trabalhar legal": {
+            "descricao": "Pra trabalhar sem reclamar de clique duplo.",
+            "links":  [
+                {
+                    "name": "Mouse Gamer Fortrek Black Hawk RGB",
+                    "url": "https://amzn.to/4sFYiEU",
+                    "valor": "R$ 79,90",
+                    "valor_original": "R$ 79,90"
+                },
+                
+                {
+                    "name": "Mouse Gamer Blackfire 7200 DPI Fortrek",
+                    "url": "https://amzn.to/4rs4SNX",
+                    "valor": "R$ 66,51",
+                    "valor_original": "R$ 66,51"
+                },
+                
+                {
+                    "name": "Mouse Gamer Exbom 7 Botões Programáveis",
+                    "url": "https://amzn.to/4ddpd6c",
+                    "valor": "R$ 17,80",
+                    "valor_original": "R$ 29,90"
+                }
+            ]
+        },
+        "CozinhaDev": {
+            "descricao": "Vai um lanche ai?",
+            "links":  [
+                {
+                    "name": "Air Fryer WAP 5,2L",
+                    "url": "https://amzn.to/4rHAOhP",
+                    "valor": "R$ 199,00",
+                    "valor_original": "R$ 349.90"
+                }
+            ]
+        },
+        "Jogatinas da Noite": {
+            "descricao": "Pra jogar sem travar, sem lag e sem reclamar",
+            "links":  [
+                {
+                    "name": "Controle Gamer Redragon Saturn Preto USB",
+                    "url": "https://amzn.to/4ucwSrA",
+                    "valor": "R$ 119,90",
+                    "valor_original": "R$ 160,00"
+                }
+            ]
+        }
+    }
+
+}
