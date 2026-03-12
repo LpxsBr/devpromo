@@ -3,26 +3,60 @@
     "produtos": {
         "Equipamento pra trabalhar legal": {
             "descricao": "Pra trabalhar sem reclamar de clique duplo.",
-            "links":  [
-                {
-                    "name": "Mouse Gamer Fortrek Black Hawk RGB",
-                    "url": "https://amzn.to/4sFYiEU",
-                    "valor": "R$ 79,90",
-                    "valor_original": "R$ 79,90"
-                },
-                
+            "links": [
                 {
                     "name": "Mouse Gamer Blackfire 7200 DPI Fortrek",
                     "url": "https://amzn.to/4rs4SNX",
                     "valor": "R$ 66,51",
                     "valor_original": "R$ 66,51"
                 },
-                
                 {
                     "name": "Mouse Gamer Exbom 7 Botões Programáveis",
                     "url": "https://amzn.to/4ddpd6c",
                     "valor": "R$ 17,80",
                     "valor_original": "R$ 29,90"
+                },
+                {
+                    "name": "Mouse Gamer Anúbis 7 Botões 3200",
+                    "url": "https://amzn.to/4cIrvKD",
+                    "valor": "R$ 26,90 ",
+                    "valor_original": "R$ 34,90 "
+                },
+                {
+                    "name": "Mouse Gamer Redragon K1ng 1K Preto USB Tipo-C",
+                    "url": "https://amzn.to/4bq6u56",
+                    "valor": "R$ 87,99 ",
+                    "valor_original": "R$ 153,00"
+                },
+                {
+                    "name": "Produto Amazon",
+                    "url": "https://amzn.to/4bq6u56",
+                    "valor": "",
+                    "valor_original": ""
+                },
+                {
+                    "name": "Produto Amazon",
+                    "url": "https://amzn.to/4rtjddc",
+                    "valor": "",
+                    "valor_original": ""
+                },
+                {
+                    "name": "Produto Amazon",
+                    "url": "https://amzn.to/4rMoPj3",
+                    "valor": "",
+                    "valor_original": ""
+                },
+                {
+                    "name": "Produto Amazon",
+                    "url": "https://amzn.to/4uvyME4",
+                    "valor": "",
+                    "valor_original": ""
+                },
+                {
+                    "name": "Produto Amazon",
+                    "url": "https://amzn.to/4um2r2t",
+                    "valor": "",
+                    "valor_original": ""
                 }
             ]
         },
